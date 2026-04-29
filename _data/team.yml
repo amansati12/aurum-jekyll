@@ -1,0 +1,24 @@
+# ============================================================
+# Aurum Bites — Team Data
+# Used by: about.md
+# ============================================================
+
+- name: "Arjun Malhotra"
+  role: "Founder & Head Chef"
+  avatar: "https://i.pravatar.cc/120?img=33"
+  bio: "Trained at Le Cordon Bleu Paris. Former sous chef at Noma Copenhagen."
+
+- name: "Meera Singh"
+  role: "Creative Director"
+  avatar: "https://i.pravatar.cc/120?img=17"
+  bio: "15 years in hospitality branding. Former brand head at The Leela Palaces."
+
+- name: "Dev Khanna"
+  role: "Pastry Chef"
+  avatar: "https://i.pravatar.cc/120?img=52"
+  bio: "Trained under Pierre Hermé in Paris. Specialist in luxury dessert engineering."
+
+- name: "Riya Desai"
+  role: "Head of Operations"
+  avatar: "https://i.pravatar.cc/120?img=29"
+  bio: "MBA from IIM-A. Built the Aurum supply chain from zero to 4 cities."

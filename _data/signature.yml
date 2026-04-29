@@ -1,0 +1,39 @@
+# ============================================================
+# Aurum Bites — Signature Collection Data
+# Used by: signature.md
+# ============================================================
+
+- name: "Caviar Egg Toast"
+  label: "Breakfast Luxury"
+  price: "999"
+  image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80"
+  description: "Brioche toast, slow-scrambled hen's eggs, crème fraîche, Ossetra caviar, chives."
+  number: "03"
+
+- name: "Saffron Lobster Roll"
+  label: "Seafood"
+  price: "2,299"
+  image: "https://images.unsplash.com/photo-1600335895229-6e75511892c8?w=600&q=80"
+  description: "Butter-poached Canadian lobster, saffron aioli, pickled celery, brioche roll."
+  number: "04"
+
+- name: "Gold Leaf Crème Brûlée"
+  label: "Dessert"
+  price: "649"
+  image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80"
+  description: "Tahitian vanilla custard, caramelised demerara crust, 24k edible gold leaf."
+  number: "05"
+
+- name: "Foie Gras Slider"
+  label: "Limited Edition"
+  price: "1,299"
+  image: "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80"
+  description: "Pan-seared duck foie gras, fig compote, brioche slider, micro herbs, balsamic glaze."
+  number: "06"
+
+- name: "White Truffle Risotto Balls"
+  label: "Starter"
+  price: "899"
+  image: "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=600&q=80"
+  description: "Carnaroli risotto, Parmigiano-Reggiano, white truffle oil, crispy panko crust."
+  number: "07"

@@ -1,0 +1,120 @@
+---
+layout: default
+---
+
+<div class="page-header">
+  {% if page.image %}
+  <img src="{{ page.image }}" alt="{{ page.title }}" class="page-header-bg">
+  {% else %}
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80" alt="{{ page.title }}" class="page-header-bg">
+  {% endif %}
+  <div class="page-header-overlay"></div>
+  <div class="container page-header-content">
+    <span class="section-label">{{ page.category | default: "Food Stories" }}</span>
+    <h1 style="color:var(--white);">{{ page.title }}</h1>
+    <p class="mt-2" style="color:var(--gray-mid);font-size:0.875rem;">
+      {{ page.date | date: "%B %d, %Y" }}
+      {% if page.author %}&nbsp;·&nbsp; By {{ page.author }}{% endif %}
+    </p>
+  </div>
+</div>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <!-- Post Meta -->
+        <div style="display:flex;align-items:center;gap:1.5rem;padding-bottom:2rem;margin-bottom:2rem;border-bottom:1px solid rgba(201,168,76,0.15);">
+          {% if page.author_avatar %}
+          <img src="{{ page.author_avatar }}" alt="{{ page.author }}" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);">
+          {% endif %}
+          <div>
+            {% if page.author %}
+            <div style="font-family:var(--font-accent);font-size:0.75rem;font-weight:700;color:var(--white);text-transform:uppercase;letter-spacing:0.1em;">{{ page.author }}</div>
+            {% endif %}
+            <div style="font-size:0.8rem;color:var(--gray-mid);">{{ page.date | date: "%B %d, %Y" }} &nbsp;·&nbsp; {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</div>
+          </div>
+          {% if page.tags %}
+          <div style="margin-left:auto;display:flex;gap:0.5rem;flex-wrap:wrap;">
+            {% for tag in page.tags %}
+            <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.2);color:var(--gold);font-family:var(--font-accent);font-size:0.6rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;padding:0.25rem 0.75rem;border-radius:999px;">{{ tag }}</span>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+
+        <!-- Post Content -->
+        <div class="post-content" style="font-family:var(--font-body);font-size:1.05rem;line-height:1.9;color:rgba(255,255,255,0.8);">
+          {{ content }}
+        </div>
+
+        <!-- Post Footer -->
+        <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,0.15);">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+            <a href="{{ '/stories/' | relative_url }}" class="btn-outline-gold" style="font-size:0.65rem;">
+              <i class="bi bi-arrow-left"></i> Back to Stories
+            </a>
+            <div style="display:flex;gap:0.75rem;align-items:center;">
+              <span style="font-family:var(--font-accent);font-size:0.65rem;letter-spacing:0.2em;color:var(--gray-mid);text-transform:uppercase;">Share</span>
+              <a href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&url={{ page.url | absolute_url | url_encode }}" target="_blank" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+              <a href="https://wa.me/?text={{ page.title | url_encode }}%20{{ page.url | absolute_url | url_encode }}" target="_blank" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Posts -->
+{% assign related = site.posts | where_exp: "post", "post.url != page.url" | limit: 3 %}
+{% if related.size > 0 %}
+<section class="section-pad bg-black-mid">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-label">Continue Reading</span>
+      <h2>More <span class="text-gold">Food Stories</span></h2>
+    </div>
+    <div class="row g-4">
+      {% for post in related %}
+      <div class="col-md-4 reveal reveal-delay-{{ forloop.index }}">
+        <div class="blog-card">
+          <div style="overflow:hidden;">
+            <img src="{{ post.image | default: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80' }}"
+                 alt="{{ post.title }}" class="blog-card-img">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-date">{{ post.date | date: "%B %d, %Y" }} &nbsp;·&nbsp; {{ post.category | default: "Stories" }}</div>
+            <div class="blog-title">{{ post.title }}</div>
+            <p style="font-size:0.85rem;margin-bottom:1.25rem;">{{ post.excerpt | strip_html | truncatewords: 20 }}</p>
+            <a href="{{ post.url | relative_url }}" style="font-family:var(--font-accent);font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">
+              Read More <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<style>
+.post-content h2 { font-size:1.8rem;color:var(--white);margin:2.5rem 0 1rem; }
+.post-content h3 { font-size:1.4rem;color:var(--white);margin:2rem 0 0.75rem; }
+.post-content p  { margin-bottom:1.5rem;color:rgba(255,255,255,0.8); }
+.post-content strong { color:var(--gold); }
+.post-content em { color:var(--white-off); }
+.post-content blockquote {
+  border-left:3px solid var(--gold);
+  margin:2rem 0;padding:1rem 1.5rem;
+  background:rgba(201,168,76,0.05);border-radius:0 8px 8px 0;
+  font-family:var(--font-display);font-style:italic;font-size:1.1rem;color:var(--white-off);
+}
+.post-content img { border-radius:12px;margin:2rem 0;width:100%;height:auto; }
+.post-content ul, .post-content ol { padding-left:1.5rem;margin-bottom:1.5rem; }
+.post-content li { margin-bottom:0.5rem;color:rgba(255,255,255,0.8); }
+.post-content a { color:var(--gold);text-decoration:underline;text-underline-offset:3px; }
+</style>

@@ -1,0 +1,24 @@
+{% comment %}
+  Usage:
+  {% include page-header.html
+     label="Our Story"
+     title="Born from <span class='text-gold'>Passion</span>"
+     subtitle="A dream to make every fast food experience feel like a luxury occasion."
+     image="https://..."
+  %}
+{% endcomment %}
+
+<div class="page-header">
+  <img src="{{ include.image | default: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80' }}"
+       alt="{{ include.label }}" class="page-header-bg" loading="lazy">
+  <div class="page-header-overlay"></div>
+  <div class="container page-header-content">
+    {% if include.label %}
+    <span class="section-label">{{ include.label }}</span>
+    {% endif %}
+    <h1 style="color:var(--white);">{{ include.title }}</h1>
+    {% if include.subtitle %}
+    <p class="mt-3" style="max-width:560px;">{{ include.subtitle }}</p>
+    {% endif %}
+  </div>
+</div>

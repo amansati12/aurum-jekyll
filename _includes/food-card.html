@@ -1,0 +1,42 @@
+{% comment %}
+  Usage:
+  {% include food-card.html
+     id="b01"
+     name="The Royal Stack"
+     category="Premium Burger"
+     price="849"
+     image="https://..."
+     description="Wagyu beef patty..."
+     badge="Bestseller"
+     url="/menu/royal-stack/"
+  %}
+{% endcomment %}
+
+<div class="food-card h-100" data-category="{{ include.data_category }}">
+  <div style="overflow:hidden;">
+    <img src="{{ include.image }}" alt="{{ include.name }}" class="food-card-img"
+         loading="lazy">
+  </div>
+
+  {% if include.badge %}
+  <div class="food-card-badge">{{ include.badge }}</div>
+  {% endif %}
+
+  <div class="food-card-body">
+    <div class="food-card-category">{{ include.category }}</div>
+    <div class="food-card-title">{{ include.name }}</div>
+    <div class="food-card-desc">{{ include.description }}</div>
+    <div class="food-card-footer">
+      <div class="food-card-price">
+        <span class="currency">₹</span>{{ include.price }}
+      </div>
+      {% if include.url %}
+      <a href="{{ include.url | relative_url }}"
+         class="btn-outline-gold py-1 px-3"
+         style="font-size:0.65rem;">
+        Details
+      </a>
+      {% endif %}
+    </div>
+  </div>
+</div>

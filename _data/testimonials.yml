@@ -1,0 +1,76 @@
+# ============================================================
+# Aurum Bites — Testimonials Data
+# Used by: index.md, testimonials.md
+# ============================================================
+
+- name: "Ananya Mehta"
+  role: "Food Critic, The Hindu"
+  avatar: "https://i.pravatar.cc/48?img=11"
+  rating: 5
+  quote: "Aurum has completely changed what I expect from fast food. The truffle fries are an obsession."
+  date: "March 2025"
+  platform: "Google"
+
+- name: "Rahul Kapoor"
+  role: "Restaurateur, Delhi"
+  avatar: "https://i.pravatar.cc/48?img=25"
+  rating: 5
+  quote: "The Royal Stack is the best burger I've had in India. Michelin-quality ingredients, street food speed."
+  date: "February 2025"
+  platform: "Zomato"
+
+- name: "Priya Nair"
+  role: "Lifestyle Influencer"
+  avatar: "https://i.pravatar.cc/48?img=48"
+  rating: 5
+  quote: "Walked in expecting fast food, left feeling like I'd dined at a 5-star. Absolutely remarkable."
+  date: "April 2025"
+  platform: "Instagram"
+
+- name: "Vikram Sethi"
+  role: "Architect, Mumbai"
+  avatar: "https://i.pravatar.cc/48?img=36"
+  rating: 5
+  quote: "The interior alone is worth the visit. Feels like dining in a Milanese concept restaurant, not a fast-food chain."
+  date: "January 2025"
+  platform: "Google"
+
+- name: "Smita Rao"
+  role: "Food Blogger"
+  avatar: "https://i.pravatar.cc/48?img=20"
+  rating: 5
+  quote: "Ordered the Gold Leaf Shake on a whim. I was not prepared. It's been weeks and I still think about it."
+  date: "March 2025"
+  platform: "Swiggy"
+
+- name: "Nikhil Joshi"
+  role: "CEO, TechWave India"
+  avatar: "https://i.pravatar.cc/48?img=60"
+  rating: 5
+  quote: "We hosted our team lunch here. 15 people, every single one left with a smile. Service is impeccable."
+  date: "February 2025"
+  platform: "Google"
+
+- name: "Kavya Krishnan"
+  role: "Chef & Author"
+  avatar: "https://i.pravatar.cc/48?img=44"
+  rating: 5
+  quote: "As a chef, I'm hard to impress. The Inferno Margherita silenced me. That crust, that char — it's the real thing."
+  date: "April 2025"
+  platform: "Google"
+
+- name: "Aditya Bhatt"
+  role: "Travel Writer"
+  avatar: "https://i.pravatar.cc/48?img=55"
+  rating: 5
+  quote: "I've eaten in 40 countries. The Aurum Crown is in my top 5 burgers. Full stop. No caveats."
+  date: "March 2025"
+  platform: "TripAdvisor"
+
+- name: "Sonal Mehra"
+  role: "Interior Designer"
+  avatar: "https://i.pravatar.cc/48?img=32"
+  rating: 4
+  quote: "Stunning space, exceptional food. The Dark Chocolate Fondant is a religious experience. Slightly pricey but worth every rupee."
+  date: "January 2025"
+  platform: "Zomato"
